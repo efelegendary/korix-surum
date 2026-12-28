@@ -33,7 +33,7 @@ Kablo çıkınca ya da ağın değişince Windows Güvenlik Duvarı Korix için 
 
 Korix şimdilik Play Store'da yok; uygulamayı aynı adresten APK olarak kuruyorsun.
 
-1. Telefonun tarayıcısında indirme adresini aç ve **.apk** ile biten dosyayı indir.
+1. Bilgisayarda Korix'te **Telefonlar → Telefon ekle → Telefona kur**'a bas ve çıkan QR kodu telefonunun kendi kamerasıyla okut; indirme sayfası açılır. İstersen adresi elle de açabilirsin. **.apk** ile biten dosyayı indir.
 2. Dosyayı aç. Android, tarayıcının uygulama yüklemesine izin vermeni ister: izin ver ve geri dön.
 3. Play Protect bir uyarı gösterirse **Ayrıntılar**'a, sonra **Yine de yükle**'ye dokun.
 
@@ -46,7 +46,7 @@ Bu adımı bir kez yaparsın; telefon ve bilgisayar aynı Wi-Fi ağında olmalı
 1. Bilgisayarda Korix'te **Telefonlar → Telefon ekle**'ye bas. Ekranda 2 dakika geçerli bir QR kod çıkar.
 2. Telefonda Korix'i aç, **Kumanda**'yı seçip **Devam**'a dokun ve QR kodu okut. (Ev yardımcısı, evde sürekli şarjda duran eski bir telefon içindir.)
 3. Telefon 6 haneli bir kod gösterir. Bu kodu bilgisayardaki pencereye yaz.
-4. Telefon parmak izini ister. Kapatma, kilitleme gibi her komut bundan sonra parmak izinle onaylanır.
+4. Telefon parmak izini ister. Telefonunda kayıtlı parmak izi yoksa Korix eklemen için ayarı açar. Kapatma, kilitleme gibi her komut bundan sonra parmak izinle onaylanır.
 
 Telefona sonradan yeni bir parmak izi eklersen Korix'in anahtarı güvenlik gereği geçersiz olur. O zaman telefonu bilgisayara yeniden eklemen gerekir.
 
@@ -75,6 +75,7 @@ Bilmen gerekenler:
 
 - **Güncelleme:** Korix günde bir kez yeni sürüm olup olmadığına bakar ve yalnızca haber verir. Sen "Güncelle" demeden hiçbir şey inmez. Bilgisayarda yönetici izni istenir. Bilgisayarda yeni sürümle sorun çıkarsa Ayarlar'dan önceki sürüme dönebilirsin.
 - **Kaldırma:** Bilgisayarda Windows Ayarlar → Uygulamalar → Korix → Kaldır. Telefonda normal uygulama silme.
-- **Gizlilik:** Ölçümler ve geçmiş yalnızca senin bilgisayarında saklanır; hesap yok. Evin dışındayken bağlantı ortak bir aktarma sunucusu üzerinden geçebilir, ama baştan sona şifrelidir; sunucu içeriği okuyamaz. Ekran görüntüsü bu sunucudan hiç geçmez ve Korix onu kaydetmez.
+- **Gizlilik:** Ölçümler ve geçmiş yalnızca senin bilgisayarında saklanır; hesap yok. Evin dışındayken bağlantı ortak bir aktarma sunucusu üzerinden geçebilir, ama baştan sona şifrelidir; sunucu içeriği okuyamaz. Ekran görüntüsü bu sunucudan hiç geçmez ve Korix onu kaydetmez. Telefondaki QR okuyucu Google'ın ML Kit bileşenini kullanır; bu bileşen Google'a telefon modeli, Android ve Korix sürümü, kuruluma özel bir kimlik, süre ve hata kodu gibi tanı ve kullanım bilgileri gönderebilir ([Google'ın listesi](https://developers.google.com/ml-kit/android-data-disclosure)).
 - **"Telefonlarını yeniden ekle" bildirimi:** Korix'in telefon listesi bozulmuş ve kurtarılamamış demektir. Bilgisayarda **Telefonlar → Telefon ekle** ile telefonunu yeniden ekle.
+- **Korix kapanırsa:** Arka planda çökerse birkaç saniyede kendiliğinden yeniden açılır. Saatin yanındaki simgeden **Korix'ten çık** dersen kapalı kalır.
 - **Sorun olursa:** Ekranın görüntüsünü, telefonunun modelini ve ne yaptığını bana yaz.
